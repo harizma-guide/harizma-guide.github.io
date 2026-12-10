@@ -1175,10 +1175,6 @@ payOverlay.addEventListener('click', function (e) {
 
 document.getElementById('payContinue').addEventListener('click', function (e) {
   e.preventDefault();
-  // Цель для Метрики: клик по «Продолжить к оплате»
-  if (typeof ym === 'function') {
-    ym(114980564, 'reachGoal', 'pay_click');
-  }
   payOverlay.classList.remove('is-open');
   startPayment(); // только теперь запускаем платёж
 });
