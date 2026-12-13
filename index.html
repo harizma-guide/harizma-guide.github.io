@@ -37,7 +37,7 @@
 <!-- ===== Twitter / X ===== -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Чек-лист по харизме — PDF за  ₽">
-<meta name="twitter:description" content="Харизма — навык, а не дар. 4 рычага влияния. Скачивание сразу после оплаты.">
+<meta name="twitter:description" content="Харизма — навык, а не дар. 4 рычага влияния. Скачивание оплаты.">
 <meta name="twitter:image" content="https://harizma-guide.github.io/pre.jpeg">
 
 <!-- ===== Микроразметка: цена и звёзды в выдаче ===== -->
@@ -665,7 +665,7 @@ footer a:hover{border-color:var(--accent);color:var(--accent)}
         <div class="paid-note">Подтверждаем платёж… уже почти готово</div>
       </div>
 
-      <div class="hero-trust reveal d3">
+      <div class="hero-trust reveal d3" id="heroTrust">
         <br><br>
         <div>✔ PDF сразу после оплаты</div>
       </div>
@@ -1309,7 +1309,7 @@ form.addEventListener('submit', e => {
 })();
 function setPostPurchaseBlocksVisible(visible) {
   var displayValue = visible ? '' : 'none';
-  ['heroPrice', 'promoBanner', 'finalCtaSection'].forEach(function (id) {
+  ['heroPrice', 'promoBanner', 'finalCtaSection', 'heroTrust'].forEach(function (id) {
     var el = document.getElementById(id);
     if (el) el.style.display = displayValue;
   });
