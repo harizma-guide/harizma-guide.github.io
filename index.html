@@ -1315,13 +1315,6 @@ function setPostPurchaseBlocksVisible(visible) {
   });
 }
 
-function hideBuyButtons() {
-  document.querySelectorAll('[data-pay]').forEach(function (b) { b.style.display = 'none'; });
-  var sticky = document.getElementById('stickyCta');
-  if (sticky) sticky.style.display = 'none';
-  setPostPurchaseBlocksVisible(false);
-}
-
 function failPending() {
   // Платёж не подтвердился сейчас — обычный сайт,
   // но pending НЕ удаляем: при следующем визите проверим снова
