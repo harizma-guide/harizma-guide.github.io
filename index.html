@@ -647,7 +647,7 @@ footer a:hover{border-color:var(--accent);color:var(--accent)}
       <br>Чек-лист решает эту задачу. <b>Стоит как чашка кофе, а навык — на всю жизнь.</b></p>
       <div class="hero-cta reveal d2">
         <a class="btn big buy-link" href="#" data-pay>Забрать за 149 ₽</a>
-        <a class="btn-soft big buy-link" href="#preview">Предварительный просмотр</a>
+        <a class="btn-soft big preview-link" href="#preview">Предварительный просмотр</a>
         <div class="hero-price" id="heroPrice"><s>499 ₽</s> <b>149 ₽</b> — цена одной чашки кофе</div>
       </div>
       <!-- АКЦИЯ: дата окончания считается от опорного старта, слово «дней» не выводится -->
@@ -985,6 +985,9 @@ function hideBuyButtons() {
   document.querySelectorAll('[data-pay]').forEach(function (b) { b.style.display = 'none'; });
   var sticky = document.getElementById('stickyCta');
   if (sticky) sticky.style.display = 'none';
+  var previewBtn = document.querySelector('.preview-link');
+  if (previewBtn) previewBtn.style.display = 'none';
+  setPostPurchaseBlocksVisible(false);
 }
 
 function showChecking() {
