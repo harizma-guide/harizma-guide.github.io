@@ -151,6 +151,18 @@ header.scrolled{
 }
 .btn-ghost:hover{border-color:var(--accent)}
 
+  /* светлая кнопка с контуром акцентного цвета */
+.btn-soft{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--accent-soft);color:var(--accent-dark);
+  border:2px solid var(--accent);cursor:pointer;
+  font-family:inherit;font-weight:700;font-size:16px;
+  padding:15px 30px;border-radius:100px;text-decoration:none;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-soft:hover{background:#FFE2D4;transform:translateY(-2px)}
+.btn-soft:active{transform:translateY(0) scale(.98)}
+
 /* ---------- HERO ---------- */
 .hero{position:relative;padding:150px 0 90px;overflow:hidden}
 .hero-blob{
@@ -631,9 +643,10 @@ footer a:hover{border-color:var(--accent);color:var(--accent)}
     <div>
       <div class="badge reveal">⚡ Чек-лист без воды</div>
       <h1 class="reveal d1" style="font-size: 52px;">Харизма — не талант.<br>Это навык, который <em>можно собрать</em> по пунктам</h1>
-      <p class="hero-sub reveal d2">Сжатый чек-лист: что такое харизма, как ею завладеть и как влиять на людей в учёбе, работе и общении. Только суть — без воды, которой и так везде слишком много.</p>
+      <p class="hero-sub reveal d2">Практичный чек-лист: что такое харизма, как ею завладеть и как влиять на людей в учёбе, работе и общении. Только суть — без воды, которой и так везде слишком много.</p>
       <div class="hero-cta reveal d2">
         <a class="btn big buy-link" href="#" data-pay>Забрать за 149 ₽</a>
+        <a class="btn-soft big buy-link" href="#preview">Предварительный просмотр</a>
         <div class="hero-price" id="heroPrice"><s>499 ₽</s> <b>149 ₽</b> — цена одной плитки шоколада</div>
       </div>
       <!-- АКЦИЯ: дата окончания считается от опорного старта, слово «дней» не выводится -->
@@ -756,7 +769,7 @@ footer a:hover{border-color:var(--accent);color:var(--accent)}
 </section>
 
 <!-- ================= PREVIEW ================= -->
-<section class="preview">
+<section class="preview" id="preview">
   <div class="wrap">
     <div class="kicker reveal">Превью</div>
     <h2 class="reveal d1">Никакого кота в мешке</h2>
